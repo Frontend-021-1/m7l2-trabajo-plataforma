@@ -1,11 +1,17 @@
 <script setup>
 import ApiExample from './components/ApiExample.vue';
+import Navbar from './components/Navbar.vue';
+import Products from './components/Products.vue';
 
 </script>
 
 <template>
-  <h1>You did it!</h1>
-  <ApiExample />
+  <Navbar />
+  <main class="container my-4">
+    <ApiExample />
+    <hr class="my-5">
+    <Products />
+  </main>
 </template>
 
 <style scoped></style>

@@ -17,7 +17,7 @@ class UsersService {
   async fetchAllUsers() {
     this.isLoading.value = true;
     try {
-      const usersApi = await apiClient.get('/users');
+      const usersApi = await apiClient.get('/users?per_page=12');
       this.#users.value = usersApi.data.data;
     } catch (error) {
       console.log(error);
